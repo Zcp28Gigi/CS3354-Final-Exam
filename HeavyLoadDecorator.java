@@ -1,10 +1,4 @@
 public class HeavyLoadDecorator extends ShippingDecorator {
-
-    // Create the Concrete Decorator: Create a class HeavyLoadDecorator that extends your abstract
-    // decorator.
-
-    // In the calculate method, call the wrapped strategy’s calculation and then add 15.0 to the
-    // result.
     public HeavyLoadDecorator(ShippingStrategy decoratedShipping) {
         super(decoratedShipping);
     }

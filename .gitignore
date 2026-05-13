@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Compiled files
+*.class
+out/
+bin/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db

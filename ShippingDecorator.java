@@ -1,5 +1,7 @@
 abstract class ShippingDecorator implements ShippingStrategy {
-    protected ShippingStrategy decoratedShipping;
+    // Create an abstract class ShippingDecorator that implements ShippingStrategy. It should hold a
+    // private reference to a ShippingStrategy (the object it is wrapping).
+    private ShippingStrategy decoratedShipping;
 
     public ShippingDecorator(ShippingStrategy decoratedShipping) {
         this.decoratedShipping = decoratedShipping;
@@ -7,6 +9,6 @@ abstract class ShippingDecorator implements ShippingStrategy {
 
     @Override
     public double calculate(double weight, double distance) {
-        return decoratedShipping.calculate(weight, distance) + 15.0;
+        return decoratedShipping.calculate(weight, distance);
     }
 }
